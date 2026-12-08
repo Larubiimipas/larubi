@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- KEAMANAN (CSP): hanya izinkan skrip/bingkai dari sumber yang dipakai La Rubi. Bila menambah layanan luar baru, tambahkan alamatnya di sini. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' blob: data:; frame-src https://script.google.com https://*.google.com https://*.googleusercontent.com; connect-src 'self' https://unpkg.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>La Rubi - Layanan Online Rutan Kelas IIB Raba Bima</title>
 <!-- PENCARIAN GOOGLE (SEO): deskripsi, alamat kanonik, pratinjau tautan (WhatsApp/Facebook/X), data terstruktur schema.org.
      Isi La Rubi dimuat di dalam bingkai (iframe) dan TIDAK dibaca Google; karena itu keterangan layanan ditulis di halaman ini
      (ringkasan di bawah) dan lengkap di informasi.html. -->
 <meta name="description" content="La Rubi adalah layanan online Rutan Kelas IIB Raba Bima, Kota Bima, NTB: daftar kunjungan WBP dengan barcode, izin luar biasa, pengaduan 24 jam dengan nomor tiket, self service WBP, data penghuni, dan survei kepuasan.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://larubiimipas.github.io/larubi/">
+<link rel="canonical" href="https://larubirutanraba.com/">
 <!-- Google Search Console: ganti KODE_VERIFIKASI dengan kode dari Search Console (Metode: Tag HTML), lalu hapus tanda komentar -->
 <!-- <meta name="google-site-verification" content="KODE_VERIFIKASI"> -->
 <meta property="og:type" content="website">
@@ -17,8 +20,8 @@
 <meta property="og:locale" content="id_ID">
 <meta property="og:title" content="La Rubi - Layanan Online Rutan Kelas IIB Raba Bima">
 <meta property="og:description" content="Daftar kunjungan, izin luar biasa, pengaduan 24 jam dengan nomor tiket, dan layanan Rutan Raba Bima lainnya secara online.">
-<meta property="og:url" content="https://larubiimipas.github.io/larubi/">
-<meta property="og:image" content="https://larubiimipas.github.io/larubi/ikon/og-larubi.jpg">
+<meta property="og:url" content="https://larubirutanraba.com/">
+<meta property="og:image" content="https://larubirutanraba.com/ikon/og-larubi.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="La Rubi - Layanan Online Rutan Kelas IIB Raba Bima">
@@ -26,8 +29,8 @@
 <meta name="twitter:site" content="@RutanRaba">
 <meta name="twitter:title" content="La Rubi - Layanan Online Rutan Kelas IIB Raba Bima">
 <meta name="twitter:description" content="Daftar kunjungan, izin luar biasa, pengaduan 24 jam, dan layanan Rutan Raba Bima lainnya secara online.">
-<meta name="twitter:image" content="https://larubiimipas.github.io/larubi/ikon/og-larubi.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "GovernmentOrganization", "@id": "https://larubiimipas.github.io/larubi/#rutan", "name": "Rumah Tahanan Negara Kelas IIB Raba Bima", "alternateName": ["Rutan Kelas IIB Raba Bima", "Rutan Raba Bima", "Rutan Bima"], "url": "https://rutanbima.kemenkumham.go.id", "logo": "https://larubiimipas.github.io/larubi/ikon/ikon-512.png", "image": "https://larubiimipas.github.io/larubi/ikon/og-larubi.jpg", "telephone": "+62-821-4540-0649", "address": {"@type": "PostalAddress", "streetAddress": "Jl. Pepaya No. 22, Kelurahan Rabangodu Selatan, Kecamatan Raba", "addressLocality": "Kota Bima", "addressRegion": "Nusa Tenggara Barat", "addressCountry": "ID"}, "contactPoint": [{"@type": "ContactPoint", "contactType": "Informasi dan pengaduan", "telephone": "+62-821-4540-0649", "availableLanguage": ["id"]}], "parentOrganization": {"@type": "GovernmentOrganization", "name": "Kementerian Imigrasi dan Pemasyarakatan Republik Indonesia"}, "sameAs": ["https://instagram.com/rutanraba", "https://x.com/RutanRaba", "https://www.tiktok.com/@rutanraba", "https://www.facebook.com/share/1MC2ksLtbF/", "https://rutanbima.kemenkumham.go.id"]}, {"@type": "WebApplication", "@id": "https://larubiimipas.github.io/larubi/#larubi", "name": "La Rubi - Layanan Rutan Raba Bima", "alternateName": "La Rubi", "url": "https://larubiimipas.github.io/larubi/", "description": "La Rubi adalah layanan online Rutan Kelas IIB Raba Bima, Kota Bima, NTB: daftar kunjungan WBP dengan barcode, izin luar biasa, pengaduan 24 jam dengan nomor tiket, self service WBP, data penghuni, dan survei kepuasan.", "inLanguage": ["id", "en"], "applicationCategory": "GovernmentApplication", "operatingSystem": "Semua (browser, Android)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"}, "provider": {"@id": "https://larubiimipas.github.io/larubi/#rutan"}, "image": "https://larubiimipas.github.io/larubi/ikon/og-larubi.jpg"}, {"@type": "WebSite", "@id": "https://larubiimipas.github.io/larubi/#situs", "name": "La Rubi", "url": "https://larubiimipas.github.io/larubi/", "inLanguage": "id", "publisher": {"@id": "https://larubiimipas.github.io/larubi/#rutan"}}]}</script>
+<meta name="twitter:image" content="https://larubirutanraba.com/ikon/og-larubi.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "GovernmentOrganization", "@id": "https://larubirutanraba.com/#rutan", "name": "Rumah Tahanan Negara Kelas IIB Raba Bima", "alternateName": ["Rutan Kelas IIB Raba Bima", "Rutan Raba Bima", "Rutan Bima"], "url": "https://rutanbima.kemenkumham.go.id", "logo": "https://larubirutanraba.com/ikon/ikon-512.png", "image": "https://larubirutanraba.com/ikon/og-larubi.jpg", "telephone": "+62-821-4540-0649", "address": {"@type": "PostalAddress", "streetAddress": "Jl. Pepaya No. 22, Kelurahan Rabangodu Selatan, Kecamatan Raba", "addressLocality": "Kota Bima", "addressRegion": "Nusa Tenggara Barat", "addressCountry": "ID"}, "contactPoint": [{"@type": "ContactPoint", "contactType": "Informasi dan pengaduan", "telephone": "+62-821-4540-0649", "availableLanguage": ["id"]}], "parentOrganization": {"@type": "GovernmentOrganization", "name": "Kementerian Imigrasi dan Pemasyarakatan Republik Indonesia"}, "sameAs": ["https://instagram.com/rutanraba", "https://x.com/RutanRaba", "https://www.tiktok.com/@rutanraba", "https://www.facebook.com/share/1MC2ksLtbF/", "https://rutanbima.kemenkumham.go.id"]}, {"@type": "WebApplication", "@id": "https://larubirutanraba.com/#larubi", "name": "La Rubi - Layanan Rutan Raba Bima", "alternateName": "La Rubi", "url": "https://larubirutanraba.com/", "description": "La Rubi adalah layanan online Rutan Kelas IIB Raba Bima, Kota Bima, NTB: daftar kunjungan WBP dengan barcode, izin luar biasa, pengaduan 24 jam dengan nomor tiket, self service WBP, data penghuni, dan survei kepuasan.", "inLanguage": ["id", "en"], "applicationCategory": "GovernmentApplication", "operatingSystem": "Semua (browser, Android)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"}, "provider": {"@id": "https://larubirutanraba.com/#rutan"}, "image": "https://larubirutanraba.com/ikon/og-larubi.jpg"}, {"@type": "WebSite", "@id": "https://larubirutanraba.com/#situs", "name": "La Rubi", "url": "https://larubirutanraba.com/", "inLanguage": "id", "publisher": {"@id": "https://larubirutanraba.com/#rutan"}}]}</script>
 <!-- aplikasi terpasang (PWA): "Instal aplikasi" di Chrome & APK dari PWABuilder -->
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#16304F">
@@ -200,6 +203,8 @@
   var HTML5QR = ['https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js',
     'https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js',
     'https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js'];
+  /* sidik file html5-qrcode 2.3.8 (sama di ketiga server); wajib diganti bila versi pustaka diganti */
+  var SRI_QR = 'sha384-c9d8RFSL+u3exBOJ4Yp3HUJXS4znl9f+z66d1y54ig+ea249SpqR+w1wyvXz/lk+';
   function $(id) { return document.getElementById('km-' + id); }
   function sahAsal(o) { return /^https:\/\/([a-z0-9-]+\.)*(googleusercontent\.com|google\.com)$/i.test(o); }
   var S = null;
@@ -209,6 +214,7 @@
     return new Promise(function (res, rej) {
       var s = document.createElement('script'), t = setTimeout(function () { s.onload = s.onerror = null; s.remove(); rej(); }, 12000);
       s.src = url; s.async = true;
+      s.crossOrigin = 'anonymous'; s.integrity = SRI_QR;   /* tolak file pustaka yang sudah diubah orang lain */
       s.onload = function () { clearTimeout(t); window.Html5Qrcode ? res() : rej(); };
       s.onerror = function () { clearTimeout(t); s.remove(); rej(); };
       document.head.appendChild(s);
