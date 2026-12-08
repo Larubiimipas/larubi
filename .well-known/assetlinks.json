@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.larubirutanraba.twa",
+        "sha256_cert_fingerprints": ["69:71:66:F9:2B:56:48:3D:F5:45:9F:D3:21:CE:57:42:68:4C:E5:7C:39:64:20:EA:A7:3E:07:8D:0C:F4:22:0E"]
+      }
+    }]
